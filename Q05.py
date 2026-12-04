@@ -1,4 +1,4 @@
-# Q5: Write a program to read all lines of a file using the readlines() function. <PARSED TEXT FOR PAGE: 7 / 8>
+# Q5: Write a program to read all lines of a file using the readlines() function. 
 
 file_name = "sample.txt"
 
